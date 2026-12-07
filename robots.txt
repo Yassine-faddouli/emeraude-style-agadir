@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://emeraude-style-agadir.vercel.app/sitemap.xml
